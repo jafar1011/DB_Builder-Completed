@@ -1,0 +1,8 @@
+C:\Users\jafar\Desktop\Databases Builder\Databases\obj\x86\Debug\Databases.Form1.resources
+C:\Users\jafar\Desktop\Databases Builder\Databases\obj\x86\Debug\Databases.Properties.Resources.resources
+C:\Users\jafar\Desktop\Databases Builder\Databases\obj\x86\Debug\Databases.csproj.GenerateResource.cache
+C:\Users\jafar\Desktop\Databases Builder\Databases\obj\x86\Debug\Databases.csprojResolveAssemblyReference.cache
+C:\Users\jafar\Desktop\Databases Builder\Databases\bin\Debug\Databases.exe
+C:\Users\jafar\Desktop\Databases Builder\Databases\bin\Debug\Databases.pdb
+C:\Users\jafar\Desktop\Databases Builder\Databases\obj\x86\Debug\Databases.exe
+C:\Users\jafar\Desktop\Databases Builder\Databases\obj\x86\Debug\Databases.pdb
